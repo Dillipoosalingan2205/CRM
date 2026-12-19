@@ -1,0 +1,15 @@
+{
+  "name": "round2-crm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack CRM application with React, TypeScript, Tailwind CSS, Express, and PostgreSQL",
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c blue,green \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "db:migrate": "npm --prefix backend run db:migrate",
+    "typecheck": "npm --prefix backend run typecheck && npm --prefix frontend run typecheck"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
